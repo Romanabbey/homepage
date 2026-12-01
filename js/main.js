@@ -131,6 +131,8 @@
         });
       });
     });
+    var want = location.hash.slice(1);
+    tabs.forEach(function (t) { if (want && t.getAttribute("data-cat") === want) t.click(); });
   }
 
   // 첫 화면 슬라이드: 6.5초마다 자동 전환, 일시정지 버튼으로 멈춤

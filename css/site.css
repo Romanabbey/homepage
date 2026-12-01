@@ -943,3 +943,6 @@ h1,h2,h3{word-break:keep-all;text-wrap:balance}
 .feat-txt{margin-top:20px;margin-bottom:8px}
 .feat-txt h3{font-size:20px;margin:0 0 8px;color:var(--ink)}
 .feat-txt p{font-size:15.5px;line-height:1.75;color:var(--ink2);margin:0}
+.col-all{display:flex;justify-content:center;align-items:center;gap:10px;margin-top:22px;padding:20px 16px;border:1px dashed #9db8e0;border-radius:6px;font-size:17px;font-weight:700;color:#1f4fa8;text-align:center}
+.col-all svg{width:18px;height:18px;flex:none}
+.col-all:hover{background:#fff}
