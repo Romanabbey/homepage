@@ -262,5 +262,17 @@
   "pm25": "나쁨",
   "category": "dust",
   "phrase": "야외에 오래 머무르는 건 피해 보세요."
+ },
+ {
+  "date": "2026-12-02",
+  "sky": "흐림",
+  "precip": false,
+  "tmn": 1,
+  "tmx": 14,
+  "pop": 60,
+  "pm10": "좋음",
+  "pm25": "좋음",
+  "category": "diurnal",
+  "phrase": "입고 벗기 편한 옷을 입으세요."
  }
 ]
