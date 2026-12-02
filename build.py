@@ -723,14 +723,18 @@ def build_home():
 
 def category_column_html(category):
     """진료 페이지(다이어트·바른성장 등): FAQ 바로 위에 해당 분류 칼럼의 썸네일 카드(제목만 + 자세히 보기). 게시된 칼럼이 없으면 표시하지 않는다."""
-    arts = [a for a in ARTICLES if a["category"] == category][:3]
+    all_arts = [a for a in ARTICLES if a["category"] == category]
+    arts = all_arts[:3]
     if not arts:
         return ""
+    more = (f"<a class='col-all' href='column/#{category}'>{esc(COL_CATS[category][0])} 칼럼 {len(all_arts)}편 모두 보기 {ico('arrow')}</a>"
+            if len(all_arts) > len(arts) else "")
     rows = "".join(f"<div class='col-row'>{col_row_item(a)}</div>" for a in arts)
     return f"""<section class="sec sec-tint">
   <div class="container narrow">
     <div class="sec-head left"><span class="tag">COLUMN</span><h2>칼럼으로 더 읽어 보세요</h2></div>
     {rows}
+    {more}
   </div>
 </section>"""
 
@@ -788,7 +792,7 @@ PRODUCTS = {
         tagline="숨 쉬는 일상을 위한 처방",
         lead="호흡기와 목의 불편감을 관리하기 위한 한약 처방입니다. 영양제처럼 꾸준히 복용하는 방식으로 상담합니다.",
         extra="엔오(NO, 산화질소)는 말초 혈관을 넓히고 한약 성분의 작용을 보조합니다.",
-        feature=["bopae-respiratory-guide", "runny-nose-cold-or-rhinitis"],
+        feature=["bopae-respiratory-guide"], feature_fill=3,
         facts=["1박스 45포", "하루 3회 기준 15일분", "꿀 없는 제로 버전도 있음"],
         herbs=["길경", "대청엽", "우방자", "금은화", "연교", "죽엽", "포공영", "박하", "오미자", "사삼", "맥문동", "유근피", "산약", "감초", "건강"],
         herbnote="길경 등은 가래와 염증 관리, 오미자·사삼·맥문동은 기침 관리, 유근피·산약은 소화 부담을 줄이는 데, 감초·건강은 처방의 조화를 위해 구성했습니다.",
@@ -848,6 +852,9 @@ def build_product(key):
     _feat = [_feat] if isinstance(_feat, str) else _feat   # 여러 칼럼이면 첫 칼럼의 영상 + 칼럼 카드를 위에서 아래로
     _fas = [next((a for a in ARTICLES if a["slug"] == sl), None) for sl in _feat]
     _fas = [a for a in _fas if a]
+    if pr.get("feature_fill"):   # 고정 글 뒤를 이 페이지(related)의 최신 칼럼으로 채움. ARTICLES는 최신순
+        _more = [a for a in ARTICLES if pr["slug"] in (a.get("related") or "") and a not in _fas]
+        _fas = _fas + _more[:max(0, pr["feature_fill"] - len(_fas))]
     fa = _fas[0] if _fas else None
     if fa:   # 진료 페이지 상단: 칼럼의 1분 영상 + 칼럼 카드
         fv = ""
@@ -860,7 +867,7 @@ def build_product(key):
   <div class="container narrow">
     <div class="sec-head left"><span class="tag">VIDEO · COLUMN</span><h2>먼저 보고 읽어 보세요</h2></div>
     {fv}
-    <div class="col-row">{"".join(col_row_item(a) for a in _fas)}</div>
+    {"".join(f"<div class='col-row'>{col_row_item(a)}</div>" for a in _fas)}
   </div>
 </section>
 """
