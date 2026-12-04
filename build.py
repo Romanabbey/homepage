@@ -408,7 +408,16 @@ def ga_snippet():
     # 미리보기(preview/)에서는 방문 통계를 수집하지 않음
     if OUT != ROOT:
         return ""
-    return (f'<script async src="https://www.googletagmanager.com/gtag/js?id={GA_ID}"></script>\n'
+    # 본인 기기 방문 제외: 주소 끝에 ?me=1 을 한 번 열면 그 브라우저는 기록하지 않음(?me=0 으로 해제). 자동 점검용 헤드리스 브라우저도 제외
+    off = ("<script>(function(){try{var m=new URLSearchParams(location.search).get('me'),s=window.localStorage;"
+           "if(m==='1')s.setItem('noga','1');if(m==='0')s.removeItem('noga');"
+           f"if(s.getItem('noga')==='1'||/HeadlessChrome/.test(navigator.userAgent))window['ga-disable-{GA_ID}']=true;"
+           "if(m==='1'||m==='0')document.addEventListener('DOMContentLoaded',function(){var d=document.createElement('div');d.setAttribute('role','status');"
+           "d.textContent=s.getItem('noga')==='1'?'이 기기의 방문은 이제 통계에서 제외됩니다.':'이 기기의 방문을 다시 통계에 포함합니다.';"
+           "d.style.cssText='position:fixed;left:16px;right:16px;top:90px;z-index:99999;max-width:480px;margin:0 auto;padding:16px 20px;border-radius:12px;background:#16264f;color:#fff;font:700 16px/1.5 sans-serif;text-align:center;box-shadow:0 12px 32px rgba(0,0,0,.25)';"
+           "document.body.appendChild(d);});}catch(e){}})();</script>\n")
+    return (off +
+            f'<script async src="https://www.googletagmanager.com/gtag/js?id={GA_ID}"></script>\n'
             "<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}"
             f"gtag('js',new Date());gtag('config','{GA_ID}',{{allow_google_signals:false,allow_ad_personalization_signals:false}});</script>\n")
 
