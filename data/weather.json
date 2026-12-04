@@ -274,5 +274,29 @@
   "pm25": "좋음",
   "category": "diurnal",
   "phrase": "입고 벗기 편한 옷을 입으세요."
+ },
+ {
+  "date": "2026-12-03",
+  "sky": "비",
+  "precip": true,
+  "tmn": 10,
+  "tmx": 13,
+  "pop": 70,
+  "pm10": "좋음",
+  "pm25": "보통",
+  "category": "rain",
+  "phrase": "실내 습도를 한 번 확인해 보세요."
+ },
+ {
+  "date": "2026-12-04",
+  "sky": "맑음",
+  "precip": false,
+  "tmn": 0,
+  "tmx": 11,
+  "pop": 20,
+  "pm10": "보통",
+  "pm25": "보통",
+  "category": "diurnal",
+  "phrase": "따뜻한 물을 자주 마셔 보세요."
  }
 ]
