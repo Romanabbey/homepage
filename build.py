@@ -408,7 +408,16 @@ def ga_snippet():
     # 미리보기(preview/)에서는 방문 통계를 수집하지 않음
     if OUT != ROOT:
         return ""
-    return (f'<script async src="https://www.googletagmanager.com/gtag/js?id={GA_ID}"></script>\n'
+    # 본인 기기 방문 제외: 주소 끝에 ?me=1 을 한 번 열면 그 브라우저는 기록하지 않음(?me=0 으로 해제). 자동 점검용 헤드리스 브라우저도 제외
+    off = ("<script>(function(){try{var m=new URLSearchParams(location.search).get('me'),s=window.localStorage;"
+           "if(m==='1')s.setItem('noga','1');if(m==='0')s.removeItem('noga');"
+           f"if(s.getItem('noga')==='1'||/HeadlessChrome/.test(navigator.userAgent))window['ga-disable-{GA_ID}']=true;"
+           "if(m==='1'||m==='0')document.addEventListener('DOMContentLoaded',function(){var d=document.createElement('div');d.setAttribute('role','status');"
+           "d.textContent=s.getItem('noga')==='1'?'이 기기의 방문은 이제 통계에서 제외됩니다.':'이 기기의 방문을 다시 통계에 포함합니다.';"
+           "d.style.cssText='position:fixed;left:16px;right:16px;top:90px;z-index:99999;max-width:480px;margin:0 auto;padding:16px 20px;border-radius:12px;background:#16264f;color:#fff;font:700 16px/1.5 sans-serif;text-align:center;box-shadow:0 12px 32px rgba(0,0,0,.25)';"
+           "document.body.appendChild(d);});}catch(e){}})();</script>\n")
+    return (off +
+            f'<script async src="https://www.googletagmanager.com/gtag/js?id={GA_ID}"></script>\n'
             "<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}"
             f"gtag('js',new Date());gtag('config','{GA_ID}',{{allow_google_signals:false,allow_ad_personalization_signals:false}});</script>\n")
 
@@ -792,7 +801,7 @@ PRODUCTS = {
         tagline="숨 쉬는 일상을 위한 처방",
         lead="호흡기와 목의 불편감을 관리하기 위한 한약 처방입니다. 영양제처럼 꾸준히 복용하는 방식으로 상담합니다.",
         extra="엔오(NO, 산화질소)는 말초 혈관을 넓히고 한약 성분의 작용을 보조합니다.",
-        feature=["bopae-respiratory-guide"], feature_fill=3,
+        feature=["bopae-respiratory-guide"], feature_fill=3, feature_label="호흡기",
         facts=["1박스 45포", "하루 3회 기준 15일분", "꿀 없는 제로 버전도 있음"],
         herbs=["길경", "대청엽", "우방자", "금은화", "연교", "죽엽", "포공영", "박하", "오미자", "사삼", "맥문동", "유근피", "산약", "감초", "건강"],
         herbnote="길경 등은 가래와 염증 관리, 오미자·사삼·맥문동은 기침 관리, 유근피·산약은 소화 부담을 줄이는 데, 감초·건강은 처방의 조화를 위해 구성했습니다.",
@@ -856,6 +865,11 @@ def build_product(key):
         _more = [a for a in ARTICLES if pr["slug"] in (a.get("related") or "") and a not in _fas]
         _fas = _fas + _more[:max(0, pr["feature_fill"] - len(_fas))]
     fa = _fas[0] if _fas else None
+    col_all = ""
+    if pr.get("feature_fill"):   # 보이는 편수보다 많으면 '모두 보기'
+        _total = sum(1 for a in ARTICLES if pr["slug"] in (a.get("related") or ""))
+        if _total > len(_fas):
+            col_all = f"<a class='col-all' href='column/#{_fas[0]['category']}'>{pr['feature_label']} 칼럼 {_total}편 모두 보기 {ico('arrow')}</a>"
     if fa:   # 진료 페이지 상단: 칼럼의 1분 영상 + 칼럼 카드
         fv = ""
         if fa.get("video"):
@@ -868,6 +882,7 @@ def build_product(key):
     <div class="sec-head left"><span class="tag">VIDEO · COLUMN</span><h2>먼저 보고 읽어 보세요</h2></div>
     {fv}
     {"".join(f"<div class='col-row'>{col_row_item(a)}</div>" for a in _fas)}
+    {col_all}
   </div>
 </section>
 """
