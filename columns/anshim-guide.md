@@ -8,6 +8,10 @@ summary: **안심환 엔오**는 신경과민, 긴장, 스트레스와 함께 �
 related: anshim.html
 image: column/anshim-og.jpg
 thumb: column/anshim-thumb.jpg
+video: IdSapJDXG7w
+video_title: 안심환 엔오 1분 요약 — 예민함과 긴장이 이어질 때
+video_desc: 진료실에서 자주 듣는 말에서 시작해 안심환 엔오가 어떤 한약인지, 어떤 모습이 이어질 때 살피는지, 드시는 방법과 미리 알려 주실 것을 1분으로 정리한 영상입니다.
+video_date: 2026-12-08
 blog: https://blog.naver.com/365khsol/224507159364
 blog_label: 네이버 블로그에서 스트레스·긴장·자율신경 이야기 이어 읽기
 status: published
