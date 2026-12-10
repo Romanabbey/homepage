@@ -23,6 +23,7 @@ CLINIC = dict(
     kakao="https://place.map.kakao.com/1052835355",          # 카카오맵: 구파발경희한의원 장소
 )
 FORM_BOPAE = "https://forms.gle/RTAiH2DJURJeiMsp9"  # 보폐고 엔오 처방 문의 접수(구글 설문지)
+FORM_ANSHIM = "https://forms.gle/BaG681yk2Wxik8uc8"  # 안심환 엔오 처방 문의 접수(구글 설문지)
 TEL = "tel:" + CLINIC["phone"].replace("-", "")
 BOOKING = "https://booking.naver.com/booking/13/bizes/1548936"  # 네이버 예약
 EXT = 'target="_blank" rel="noopener"'
@@ -888,8 +889,9 @@ def build_product(key):
 </section>
 """
     form_btn = form_note = ""
-    if key == "bopae":
-        form_btn = f'<a class="btn btn-honey" href="{FORM_BOPAE}" {EXT}>비대면 전화 처방 {ico("ext")}</a>'
+    if key in ("bopae", "anshim"):
+        _form = FORM_BOPAE if key == "bopae" else FORM_ANSHIM
+        form_btn = f'<a class="btn btn-honey" href="{_form}" {EXT}>비대면 전화 처방 {ico("ext")}</a>'
         form_note = '<p class="pp-formnote">처방 문의는 접수 후 원장이 확인하고 연락드립니다.</p>'
 
     body = f"""
