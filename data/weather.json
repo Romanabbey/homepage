@@ -370,5 +370,17 @@
   "pm25": "좋음",
   "category": "rain",
   "phrase": "실내는 환기를 짧게 자주 해 주세요."
+ },
+ {
+  "date": "2026-12-11",
+  "sky": "구름많음",
+  "precip": false,
+  "tmn": 2,
+  "tmx": 7,
+  "pop": 30,
+  "pm10": "좋음",
+  "pm25": "좋음",
+  "category": "default",
+  "phrase": "무리하지 말고 몸의 신호를 살펴 보세요."
  }
 ]
