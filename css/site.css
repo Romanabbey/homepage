@@ -816,7 +816,11 @@ h1,h2,h3{word-break:keep-all;text-wrap:balance}
 .sec-white{background:#fff}
 
 /* 건강정보 앨범형 카드 */
-.col-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;align-items:start}
+.col-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;align-items:stretch}
+/* 같은 줄 카드는 높이를 맞추고 날짜는 맨 아래에 */
+.col-grid .col-card{display:flex;flex-direction:column}
+.col-grid .cc-body{flex:1;display:flex;flex-direction:column}
+.col-grid .cc-date{margin-top:auto;padding-top:12px}
 .col-card{display:block;background:#fff;border:1px solid var(--line);border-radius:6px;overflow:hidden;transition:transform .2s,box-shadow .2s}
 .col-card:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(18,33,74,.12)}
 .cc-img{position:relative;display:block;aspect-ratio:4/3;overflow:hidden;background:var(--soft)}
