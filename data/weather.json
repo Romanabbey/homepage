@@ -406,5 +406,17 @@
   "pm25": "보통",
   "category": "default",
   "phrase": "허리를 곧게 펴고 앉아 보세요."
+ },
+ {
+  "date": "2026-12-14",
+  "sky": "흐림",
+  "precip": false,
+  "tmn": 3,
+  "tmx": 8,
+  "pop": 30,
+  "pm10": "좋음",
+  "pm25": "좋음",
+  "category": "default",
+  "phrase": "물을 자주 마시는 하루 되세요."
  }
 ]
