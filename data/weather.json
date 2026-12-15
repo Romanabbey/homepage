@@ -430,5 +430,17 @@
   "pm25": "좋음",
   "category": "default",
   "phrase": "따뜻한 물 한 잔으로 하루를 시작해 보세요."
+ },
+ {
+  "date": "2026-12-16",
+  "sky": "비",
+  "precip": true,
+  "tmn": 4,
+  "tmx": 6,
+  "pop": 60,
+  "pm10": "좋음",
+  "pm25": "좋음",
+  "category": "rain",
+  "phrase": "따뜻한 차 한 잔으로 몸을 데워 보세요."
  }
 ]
