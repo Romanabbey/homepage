@@ -10,11 +10,11 @@ image: column/growth4-og.jpg
 thumb: column/growth4-thumb.jpg
 card: column/growth4-card.jpg
 video: R9A4yuEOxiM
-video_title: 부모 키로 아이 키를 짐작하는 공식, 얼마나 맞나요? 키 이야기 4편
+video_title: 부모 키로 아이 키를 짐작하는 공식, 얼마나 맞나요? 키 성장 이야기 4편
 video_desc: 목표 키 계산식, 이 공식이 설명하는 비율, 같은 가족 안에서 자녀 키가 흩어지는 정도, 부모가 아주 크거나 작을 때의 경향, 진찰에서 함께 보는 것을 1분으로 정리했습니다.
 video_date: 2026-12-05
 blog: https://blog.naver.com/365khsol/224478379212
-blog_label: 네이버 블로그에서 키 이야기 연재 이어 읽기
+blog_label: 네이버 블로그에서 키 성장 이야기 연재 이어 읽기
 status: published
 ---
 

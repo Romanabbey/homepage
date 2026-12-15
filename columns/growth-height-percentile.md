@@ -10,11 +10,11 @@ image: column/growth-og.jpg
 thumb: column/growth-thumb.jpg
 card: column/growth-card.jpg
 video: zEWx5TpbqMw
-video_title: 성장도표 백분위, 우리 아이는 어디쯤인지 읽는 법 키 이야기 1편
+video_title: 성장도표 백분위, 우리 아이는 어디쯤인지 읽는 법 키 성장 이야기 1편
 video_desc: 백분위가 무엇인지, 우리나라 성장도표는 어떻게 만들어졌는지, 집에서 키를 재는 방법, 도표에서 위치를 찾아 기록하는 방법, 숫자를 볼 때 조심할 점을 1분으로 정리했습니다.
 video_date: 2026-11-18
 blog: https://blog.naver.com/365khsol/224478399746
-blog_label: 네이버 블로그에서 키 이야기 연재 이어 읽기
+blog_label: 네이버 블로그에서 키 성장 이야기 연재 이어 읽기
 status: published
 ---
 

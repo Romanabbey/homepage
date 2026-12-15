@@ -10,11 +10,11 @@ image: column/cough1-og.jpg
 thumb: column/cough1-thumb.jpg
 card: column/cough1-card.jpg
 video: q_bGeSJBKUY
-video_title: 오래가는 기침, 감기 뒤에도 잘 낫지 않는 이유는? 기침·가래 이야기 1편
+video_title: 오래가는 기침, 감기 뒤에도 잘 낫지 않는 이유는? 호흡기 이야기 5편
 video_desc: 감기 뒤 기침의 평균 기간, 감염 후 기침이라 부르는 구간, 기침이 남는 이유, 한약 임상시험을 모은 연구, 진찰 때 챙길 것을 1분 남짓으로 정리했습니다.
 video_date: 2026-12-11
 blog: https://blog.naver.com/365khsol/224474503039
-blog_label: 네이버 블로그에서 기침·가래 이야기 연재 이어 읽기
+blog_label: 네이버 블로그에서 호흡기 이야기 연재 이어 읽기
 status: published
 ---
 

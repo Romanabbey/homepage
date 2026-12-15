@@ -10,11 +10,11 @@ image: column/growth2-og.jpg
 thumb: column/growth2-thumb.jpg
 card: column/growth2-card.jpg
 video: eijunfqNLdA
-video_title: 유치원생 키, 또래보다 작으면 언제 살펴봐야 하나요? 키 이야기 2편
+video_title: 유치원생 키, 또래보다 작으면 언제 살펴봐야 하나요? 키 성장 이야기 2편
 video_desc: 또래보다 작다는 말의 뜻, 살펴보기 시작하는 세 가지 기준, 키를 재는 주기, 집에서 남겨 둘 기록, 기준을 읽을 때 조심할 점을 1분으로 정리했습니다.
 video_date: 2026-11-24
 blog: https://blog.naver.com/365khsol/224478374496
-blog_label: 네이버 블로그에서 키 이야기 연재 이어 읽기
+blog_label: 네이버 블로그에서 키 성장 이야기 연재 이어 읽기
 status: published
 ---
 

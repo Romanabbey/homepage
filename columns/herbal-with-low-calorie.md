@@ -10,11 +10,11 @@ image: column/diet5-og.jpg
 thumb: column/diet5-thumb.jpg
 card: column/diet5-card.jpg
 video: LSC1aeEP9cM
-video_title: 저칼로리 다이어트에 한약을 함께 쓰는 이유는 무엇인가요? 저칼로리 다이어트 이야기 2편
+video_title: 저칼로리 다이어트에 한약을 함께 쓰는 이유는 무엇인가요? 다이어트 이야기 5편
 video_desc: 식사를 줄였을 때의 배고픔 연구, 한의 비만 임상진료지침과 변증 한약 분석의 결과와 한계, 진찰에서 알려 주실 내용과 진행 순서를 1분으로 정리했습니다.
 video_date: 2026-12-09
 blog: https://blog.naver.com/365khsol/224477298500
-blog_label: 네이버 블로그에서 비만 다이어트 이야기 연재 이어 읽기
+blog_label: 네이버 블로그에서 다이어트 이야기 연재 이어 읽기
 status: published
 ---
 

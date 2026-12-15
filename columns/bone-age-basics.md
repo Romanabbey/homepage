@@ -10,11 +10,11 @@ image: column/growth7-og.jpg
 thumb: column/growth7-thumb.jpg
 card: column/growth7-card.jpg
 video: VNP2op3owhI
-video_title: 뼈 나이란 무엇이고, 실제 나이와 왜 다를까요? 뼈 나이 이야기 1편
+video_title: 뼈 나이란 무엇이고, 실제 나이와 왜 다를까요? 키 성장 이야기 6편
 video_desc: 뼈 나이가 재는 것, 실제 나이와 달라지는 이유, 앞서거나 늦을 때 읽는 방향, 결과지 숫자의 오차, 초음파 성장판 검사에서 보는 것을 1분 남짓으로 정리했습니다.
 video_date: 2026-12-15
 blog: https://blog.naver.com/365khsol/224508877834
-blog_label: 네이버 블로그에서 뼈 나이 이야기 연재 이어 읽기
+blog_label: 네이버 블로그에서 키 성장 이야기 연재 이어 읽기
 status: published
 ---
 

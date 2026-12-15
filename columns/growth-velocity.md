@@ -10,11 +10,11 @@ image: column/growth3-og.jpg
 thumb: column/growth3-thumb.jpg
 card: column/growth3-card.jpg
 video: Mw6xTkHFkE0
-video_title: 1년에 얼마나 자라야 보통인가요? 나이별 성장 속도 키 이야기 3편
+video_title: 1년에 얼마나 자라야 보통인가요? 나이별 성장 속도 키 성장 이야기 3편
 video_desc: 성장 속도를 계산하는 법, 나이별로 1년에 자라는 키, 사춘기 성장 정점이 오는 나이, 성장이 느려지는 시기, 집에서 기록하는 방법을 1분으로 정리했습니다.
 video_date: 2026-11-30
 blog: https://blog.naver.com/365khsol/224478376804
-blog_label: 네이버 블로그에서 키 이야기 연재 이어 읽기
+blog_label: 네이버 블로그에서 키 성장 이야기 연재 이어 읽기
 status: published
 ---
 

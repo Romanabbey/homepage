@@ -10,11 +10,11 @@ image: column/nose3-og.jpg
 thumb: column/nose3-thumb.jpg
 card: column/nose3-card.jpg
 video: ihur7Pvdgs8
-video_title: 후비루, 목 뒤로 넘어가는 콧물은 왜 생기나요? 코 건강 이야기 3편
+video_title: 후비루, 목 뒤로 넘어가는 콧물은 왜 생기나요? 호흡기 이야기 4편
 video_desc: 후비루가 무엇이고 어떤 코 질환에서 생기는지, 상기도기침증후군이라는 이름이 따로 있는 이유, 넘어가는 느낌에 관한 연구, 진찰 때 알려 주실 내용, 한의원에서 살피는 방법을 1분으로 정리했습니다.
 video_date: 2026-12-04
 blog: https://blog.naver.com/365khsol/224474492530
-blog_label: 네이버 블로그에서 코 건강 이야기 연재 이어 읽기
+blog_label: 네이버 블로그에서 호흡기 이야기 연재 이어 읽기
 status: published
 ---
 

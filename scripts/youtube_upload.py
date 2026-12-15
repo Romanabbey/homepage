@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """유튜브 업로드: python3 scripts/youtube_upload.py <spec.json>
 spec 예: {"video": "...mp4", "thumbnail": "...png", "title": "...", "description": "...", "tags": ["..."],
-          "privacy": "private", "category": "27", "synthetic": true, "playlist": "호흡기 건강 이야기"}
+          "privacy": "private", "category": "27", "synthetic": true, "playlist": "호흡기 이야기"}
 - 표준 라이브러리만 사용. 토큰은 scripts/youtube_auth.py 가 만든 ~/.config/youtube-token.json.
 - 기본은 비공개(private). 공개 전환은 원장이 스튜디오에서 하거나, 따로 요청한다.
 """

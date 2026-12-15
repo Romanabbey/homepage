@@ -10,11 +10,11 @@ image: column/diet2-og.jpg
 thumb: column/diet2-thumb.jpg
 card: column/diet2-card.jpg
 video: GjZdBt0xYuo
-video_title: 살은 왜 찌나요? 먹는 양과 쓰는 양의 균형 비만 이해 이야기 2편
+video_title: 살은 왜 찌나요? 먹는 양과 쓰는 양의 균형 다이어트 이야기 2편
 video_desc: 몸무게가 어떻게 정해지는지, 먹는 양과 쓰는 양은 각각 무엇이 좌우하는지, 사람마다 다른 이유, 수면과 복용 중인 약, 한의원 진찰에서 살피는 내용을 1분으로 정리했습니다.
 video_date: 2026-11-21
 blog: https://blog.naver.com/365khsol/224477290078
-blog_label: 네이버 블로그에서 비만 다이어트 이야기 연재 이어 읽기
+blog_label: 네이버 블로그에서 다이어트 이야기 연재 이어 읽기
 status: published
 ---
 

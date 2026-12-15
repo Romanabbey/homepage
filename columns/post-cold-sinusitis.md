@@ -10,11 +10,11 @@ image: column/nose2-og.jpg
 thumb: column/nose2-thumb.jpg
 card: column/nose2-card.jpg
 video: nE8a1gXEyvc
-video_title: 감기 뒤 코 증상이 오래갈 때, 축농증일까요? 코 건강 이야기 2편
+video_title: 감기 뒤 코 증상이 오래갈 때, 축농증일까요? 호흡기 이야기 3편
 video_desc: 감기와 감기 뒤 부비동염(축농증)을 나누는 시기 기준, 세균 감염을 의심하는 단서, 항생제 연구가 보여 준 것, 진찰 때 알려 주실 내용, 한의원에서 살피는 방법을 1분으로 정리했습니다.
 video_date: 2026-11-27
 blog: https://blog.naver.com/365khsol/224474484728
-blog_label: 네이버 블로그에서 코 건강 이야기 연재 이어 읽기
+blog_label: 네이버 블로그에서 호흡기 이야기 연재 이어 읽기
 status: published
 ---
 

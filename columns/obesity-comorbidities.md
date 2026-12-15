@@ -10,11 +10,11 @@ image: column/diet3-og.jpg
 thumb: column/diet3-thumb.jpg
 card: column/diet3-card.jpg
 video: hhz2JrMzoO4
-video_title: 비만이 왜 위험한가요? 한눈에 보는 동반질환 비만 이해 이야기 3편
+video_title: 비만이 왜 위험한가요? 한눈에 보는 동반질환 다이어트 이야기 3편
 video_desc: 비만과 함께 늘어나는 병, 병별로 정상 체중과 비교한 발생 비율, BMI에 따른 사망 위험, 복용 중인 약이 있을 때 알아 둘 것, 한의원 진찰에서 살피는 내용을 1분으로 정리했습니다.
 video_date: 2026-11-26
 blog: https://blog.naver.com/365khsol/224477293390
-blog_label: 네이버 블로그에서 비만 다이어트 이야기 연재 이어 읽기
+blog_label: 네이버 블로그에서 다이어트 이야기 연재 이어 읽기
 status: published
 ---
 

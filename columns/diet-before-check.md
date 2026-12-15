@@ -10,11 +10,11 @@ image: column/diet6-og.jpg
 thumb: column/diet6-thumb.jpg
 card: column/diet6-card.jpg
 video: flFCr5i0W1M
-video_title: 다이어트 시작 전에 무엇을 확인하나요? 설문·인바디·혈액검사 | 저칼로리 다이어트 이야기 3편
+video_title: 다이어트 시작 전에 무엇을 확인하나요? 설문·인바디·혈액검사 | 다이어트 이야기 6편
 video_desc: 다이어트 시작 전에 확인하는 원인과 동반 질환, 초진 설문, 약과 체중, 인바디와 혈액검사, 첫 두 달의 식단을 1분으로 정리했습니다.
 video_date: 2026-12-14
 blog: https://blog.naver.com/365khsol/224508607620
-blog_label: 네이버 블로그에서 비만 다이어트 이야기 연재 이어 읽기
+blog_label: 네이버 블로그에서 다이어트 이야기 연재 이어 읽기
 status: published
 ---
 

@@ -10,11 +10,11 @@ image: column/diet4-og.jpg
 thumb: column/diet4-thumb.jpg
 card: column/diet4-card.jpg
 video: Eh1Pj_moxwA
-video_title: 저칼로리 다이어트(VLCD·LCD)는 무엇인가요? 하루 몇 kcal? 저칼로리 다이어트 이야기 1편
+video_title: 저칼로리 다이어트(VLCD·LCD)는 무엇인가요? 하루 몇 kcal? 다이어트 이야기 4편
 video_desc: 저칼로리 다이어트의 뜻, 국내 진료지침의 하루 열량 예시, 하루 800kcal 미만 초저열량식, 단기·장기 감량 비교 연구, 한의원 진찰에서 살피는 내용을 1분으로 정리했습니다.
 video_date: 2026-12-02
 blog: https://blog.naver.com/365khsol/224477296503
-blog_label: 네이버 블로그에서 비만 다이어트 이야기 연재 이어 읽기
+blog_label: 네이버 블로그에서 다이어트 이야기 연재 이어 읽기
 status: published
 ---
 

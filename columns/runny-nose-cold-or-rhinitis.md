@@ -10,11 +10,11 @@ image: column/nose1-og.jpg
 thumb: column/nose1-thumb.jpg
 card: column/nose1-card.jpg
 video: DqU3Unmol_s
-video_title: 콧물이 계속 나는 이유, 감기인가요 비염인가요? 코 건강 이야기 1편
+video_title: 콧물이 계속 나는 이유, 감기인가요 비염인가요? 호흡기 이야기 2편
 video_desc: 콧물이 오래갈 때 감기와 비염을 가르는 단서, 며칠까지 지켜봐도 되는지, 진찰 때 알려 주실 내용, 집에서 하는 관리를 1분으로 정리했습니다.
 video_date: 2026-11-19
 blog: https://blog.naver.com/365khsol/224474481369
-blog_label: 네이버 블로그에서 코 건강 이야기 연재 이어 읽기
+blog_label: 네이버 블로그에서 호흡기 이야기 연재 이어 읽기
 status: published
 ---
 

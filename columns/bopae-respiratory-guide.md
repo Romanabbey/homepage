@@ -13,7 +13,7 @@ video_title: 보폐고 엔오 1분 요약 — 오래가는 콧물·후비루·�
 video_desc: 진료실에서 자주 듣는 말에서 시작해 코·목·기관지가 한 줄기 길로 이어져 있다는 이야기와 보폐고 엔오의 구성, 복용 방법, 진찰 순서를 1분으로 정리한 영상입니다.
 video_date: 2026-11-13
 blog: https://blog.naver.com/365khsol/224474392395
-blog_label: 네이버 블로그에서 호흡기 건강 이야기 연재 이어 읽기
+blog_label: 네이버 블로그에서 호흡기 이야기 연재 이어 읽기
 status: published
 ---
 

@@ -10,11 +10,11 @@ image: column/growth5-og.jpg
 thumb: column/growth5-thumb.jpg
 card: column/growth5-card.jpg
 video: mA9xZZpFvPI
-video_title: 초등학생 키, 반에서 작은 편이면 무엇을 확인해야 하나요? 키 이야기 5편
+video_title: 초등학생 키, 반에서 작은 편이면 무엇을 확인해야 하나요? 키 성장 이야기 5편
 video_desc: 반에서 작은 것과 3백분위 미만의 차이, 먼저 확인하는 세 가지, 흔한 이유, 진찰에서 살피는 것, 집에서 해 볼 수 있는 일, 숫자를 읽을 때 조심할 점을 1분 남짓으로 정리했습니다.
 video_date: 2026-12-10
 blog: https://blog.naver.com/365khsol/224504287738
-blog_label: 네이버 블로그에서 키 이야기 연재 이어 읽기
+blog_label: 네이버 블로그에서 키 성장 이야기 연재 이어 읽기
 status: published
 ---
 
