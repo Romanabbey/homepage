@@ -38,6 +38,11 @@ HOURS = [
 ]
 
 import hashlib as _hl
+def av(name):
+    """이미지 파일 내용이 바뀌면 주소도 바뀌게(휴대폰 캐시 방지)"""
+    return f"assets/img/{name}?v=" + _hl.md5(open(f"assets/img/{name}", "rb").read()).hexdigest()[:8]
+
+
 ASSET_V = _hl.md5((open("css/site.css", "rb").read() + open("js/main.js", "rb").read())).hexdigest()[:8]  # 캐시 갱신용
 
 MAP_EMBED = ('<div class="map-embed"><iframe src="https://www.google.com/maps/embed?pb=!1m5!3m3!1m2!1s0x357c970079609b21%3A0xf224f4ed784cac16!2z6rWs7YyM67Cc6rK97Z2s7ZWc7J2Y7JuQ!5e0!3m2!1sko!2skr!4v1794314697913!5m2!1sko!2skr" '
@@ -559,7 +564,7 @@ def popup_html():
         for l, h, x0, y0, x1, y1 in POPUP_BOXES)
     return f"""<div class="popup" id="homePopup" role="dialog" aria-modal="true" aria-label="치료 안내" hidden>
   <div class="pu-panel" tabindex="-1">
-    <div class="pu-img"><img src="assets/img/popup-guide.jpg" alt="내 몸의 불편함, 어떤 치료가 좋을지 알아볼까요? 보폐고 엔오, 안심환 엔오, 건장환 엔오, 부종환 엔오, 활력공진단, 엔오 리커버리 패치 안내" width="1200" height="2148" decoding="async">{spots}</div>
+    <div class="pu-img"><img src="assets/img/popup-guide.jpg?v={_hl.md5(open("assets/img/popup-guide.jpg","rb").read()).hexdigest()[:8]}" alt="내 몸의 불편함, 어떤 치료가 좋을지 알아볼까요? 보폐고 엔오, 안심환 엔오, 건장환 엔오, 부종환 엔오, 활력공진단, 엔오 리커버리 패치 안내" width="1200" height="2148" decoding="async">{spots}</div>
     <div class="pu-bar"><button type="button" class="pu-today">오늘 하루 보지 않기</button><button type="button" class="pu-close">닫기</button></div>
   </div>
 </div>"""
@@ -571,7 +576,7 @@ def build_home():
   <span class="lu-tag">{pr['tag']}</span>
   <h3>{pr['name']}</h3>
   <p>{pr['tagline']}</p>
-  {('<img class="poster" src="assets/img/' + pr['poster'] + '" alt="' + pr['name'] + ' 안내 이미지" loading="lazy" width="1080" height="1080">') if pr.get('poster') else ('<img src="assets/img/' + pr['img'] + '" alt="" loading="lazy" width="1400" height="1090">')}
+  {('<img class="poster" src="' + av(pr['poster']) + '" alt="' + pr['name'] + ' 안내 이미지" loading="lazy" width="1080" height="1080">') if pr.get('poster') else ('<img src="assets/img/' + pr['img'] + '" alt="" loading="lazy" width="1400" height="1090">')}
   <span class="lu-go">{ico('arrow')}</span>
 </a>""" for k, pr in PRODUCTS.items())
     gong = f"""<a class="lineup t-gong reveal" href="gongjindan.html">
@@ -587,7 +592,7 @@ def build_home():
   <span class="lu-tag">근육 · 관절</span>
   <h3>엔오 리커버리 패치</h3>
   <p>간편하게 붙이는 셀프케어</p>
-  <img class="poster" src="assets/img/poster-patch.jpg" alt="엔오 리커버리 패치 안내 이미지" loading="lazy" width="1080" height="1080">
+  <img class="poster" src="{av('poster-patch.jpg')}" alt="엔오 리커버리 패치 안내 이미지" loading="lazy" width="1080" height="1080">
   <span class="lu-go">{ico('arrow')}</span>
 </a>"""
     services = [
@@ -881,7 +886,7 @@ def build_product(key):
     if pr.get("poster"):
         _hd = pr.get("poster_hd") or pr['poster']
         _hd_px = 2006 if pr.get("poster_hd") else 1080
-        hero_visual = f'''<figure class="pp-visual poster-fig"><a href="assets/img/{_hd}" target="_blank" rel="noopener" aria-label="{pr['name']} 안내 이미지 크게 보기"><img class="poster" src="assets/img/{_hd}" alt="{pr['name']} 안내 이미지" width="{_hd_px}" height="{_hd_px}" fetchpriority="high"></a><figcaption class="pp-cap">이미지를 누르면 크게 볼 수 있습니다.</figcaption></figure>'''
+        hero_visual = f'''<figure class="pp-visual poster-fig"><a href="assets/img/{_hd}" target="_blank" rel="noopener" aria-label="{pr['name']} 안내 이미지 크게 보기"><img class="poster" src="{av(_hd)}" alt="{pr['name']} 안내 이미지" width="{_hd_px}" height="{_hd_px}" fetchpriority="high"></a><figcaption class="pp-cap">이미지를 누르면 크게 볼 수 있습니다.</figcaption></figure>'''
     else:
         hero_visual = f'''<figure class="pp-visual"><img src="assets/img/{pr['img']}" alt="" width="1400" height="1090" fetchpriority="high"><span class="pp-emb">{emblem(key)}</span></figure>'''
     chips = "".join(f"<li>{esc(h)}</li>" for h in pr["herbs"])
