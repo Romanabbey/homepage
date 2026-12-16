@@ -11,6 +11,7 @@
 .theme-bopae,.t-bopae{--c:#1f7f78;--deep:#0d4642;--soft:#dff0ee;--tint:#eef7f6}
 .theme-anshim,.t-anshim{--c:#6a5bb5;--deep:#2f2766;--soft:#e9e5f7;--tint:#f4f2fb}
 .theme-bujong,.t-bujong{--c:#2a72b8;--deep:#0f3a66;--soft:#dfecf9;--tint:#eff6fc}
+.theme-geonjang,.t-geonjang{--c:#2f8a50;--deep:#14442a;--soft:#e0f1e5;--tint:#f0f8f2}
 .theme-gong,.t-gong{--c:#b9822b;--deep:#5b3a0e;--soft:#f5e9d3;--tint:#faf3e6}
 
 *{box-sizing:border-box;margin:0;padding:0}
@@ -368,6 +369,16 @@ h1,h2,h3,h4{letter-spacing:-.03em;line-height:1.28;font-weight:800}
 @media (max-width:920px){.alt-card{grid-template-columns:1fr}.alt-card>div{padding:0 24px 26px}.alt-card figure img{min-height:0;aspect-ratio:16/10}}
 
 /* 제로 버전 안내 */
+.type-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:18px}
+.type-card{background:var(--soft);border-radius:20px;padding:24px 26px}
+.type-card h3{font-size:clamp(20px,2.2vw,26px);color:var(--deep);margin-bottom:12px}
+.type-card h3 small{font-size:.58em;font-weight:600;opacity:.7;margin-left:4px}
+.type-card .herb-note{margin-top:14px}
+.type-card .herb-chips li{background:#fff}
+.type-for .type-card{background:var(--card)}
+.type-note{margin-top:20px;color:var(--ink2);font-size:15px}
+.type-note a{color:var(--deep);font-weight:700;text-decoration:underline}
+@media(max-width:720px){.type-grid{grid-template-columns:1fr}}
 .variant{background:var(--soft);border-radius:20px;padding:30px 32px}
 .variant h3{font-size:clamp(22px,2.6vw,30px);margin:2px 0 8px;color:var(--deep)}
 .variant p{color:var(--deep);opacity:.85}
@@ -578,7 +589,7 @@ h1,h2,h3,h4{letter-spacing:-.03em;line-height:1.28;font-weight:800}
 .rc-tag{display:block;font-size:12.5px;font-weight:800;margin-bottom:4px;letter-spacing:.02em}
 .rc-t b{display:block;font-family:var(--serif);font-size:20px;letter-spacing:-.03em;line-height:1.2}
 .rc-t small{display:block;font-size:13px;opacity:.72;margin-top:4px;line-height:1.45}
-.rcard.t-bopae .rc-tag{color:#6fd6cd}.rcard.t-anshim .rc-tag{color:#b9a9f0}.rcard.t-bujong .rc-tag{color:#8fbdf0}.rcard.t-gong .rc-tag{color:#cfe1fb}
+.rcard.t-bopae .rc-tag{color:#6fd6cd}.rcard.t-anshim .rc-tag{color:#b9a9f0}.rcard.t-bujong .rc-tag{color:#8fbdf0}.rcard.t-geonjang .rc-tag{color:#8fd6a8}.rcard.t-gong .rc-tag{color:#cfe1fb}
 .rail-meta{display:flex;gap:28px;flex-wrap:wrap;font-size:12.8px;opacity:.72;margin-top:12px;padding-top:10px;border-top:1px solid rgba(255,255,255,.16)}
 .rail-meta a{opacity:1}
 /* 홈 헤더: 맨 위에 고정, 배경은 항상 아이보리(흰색 계열) — 로고·메뉴도 항상 남색 */

@@ -68,6 +68,7 @@ NAV = [
         ("보폐고 엔오", "bopae.html"),
         ("안심환 엔오", "anshim.html"),
         ("부종환 엔오", "bujong.html"),
+        ("건장환 엔오", "geonjang.html"),
         ("활력 · 해울 공진단", "gongjindan.html"),
         ("엔오 리커버리 패치", "patch.html"),
     ]),
@@ -98,6 +99,7 @@ EMBLEMS = {
     "bopae": '<path d="M8 22h30a8 8 0 10-8-8"/><path d="M8 33h40a8 8 0 11-8 8"/><path d="M8 44h20"/>',
     "anshim": '<path d="M42 8a24 24 0 1014 32 19 19 0 01-14-32z"/><circle cx="50" cy="16" r="1.5"/><circle cx="56" cy="26" r="1"/>',
     "bujong": '<path d="M32 6C23 19 14 28 14 39a18 18 0 0036 0C50 28 41 19 32 6z"/><path d="M24 41a8 8 0 008 8"/>',
+    "geonjang": '<path d="M12 16h36a8 8 0 010 16H16a8 8 0 000 16h32"/><circle cx="52" cy="48" r="1.6"/>',
     "gong": '<circle cx="32" cy="32" r="19"/><circle cx="32" cy="32" r="8"/><path d="M32 4v6M32 54v6M4 32h6M54 32h6"/>',
     "patch": '<rect x="10" y="10" width="32" height="32" rx="16"/><path d="M23 32h18M32 23v18"/>',
 }
@@ -273,7 +275,7 @@ def brand_tag(text="은평뉴타운 평생주치의"):
 
 # ------------------------------------------------------------------ 네이버 블로그 (원장님이 고른 글만)
 # data/blog_posts.json 에는 원장님이 "가져와"라고 한 새 블로그 글만 넣습니다 (scripts/add_blog_post.py 사용).
-# pages: 이 글을 아래에 보여 줄 진료 페이지 키 (accident, diet, growth, postpartum, yakchim, gongjindan, bopae, anshim, bujong, patch)
+# pages: 이 글을 아래에 보여 줄 진료 페이지 키 (accident, diet, growth, postpartum, yakchim, gongjindan, bopae, anshim, bujong, geonjang, patch)
 def load_blog_posts():
     p = os.path.join(ROOT, "data", "blog_posts.json")
     if not os.path.exists(p):
@@ -373,7 +375,7 @@ def header_html(current):
 
 def footer_html():
     groups = [
-        ("엔오처방", [("보폐고 엔오", "bopae.html"), ("안심환 엔오", "anshim.html"), ("부종환 엔오", "bujong.html"), ("활력·해울 공진단", "gongjindan.html"), ("엔오 리커버리 패치", "patch.html")]),
+        ("엔오처방", [("보폐고 엔오", "bopae.html"), ("안심환 엔오", "anshim.html"), ("부종환 엔오", "bujong.html"), ("건장환 엔오", "geonjang.html"), ("활력·해울 공진단", "gongjindan.html"), ("엔오 리커버리 패치", "patch.html")]),
         ("통증", [("목·어깨통증", "neck.html"), ("허리통증", "back.html"), ("무릎통증 (연골검사)", "knee.html"), ("발목통증", "ankle.html"), ("팔꿈치통증", "elbow.html")]),
         ("진료", [("교통사고", "accident.html"), ("다이어트", "diet.html"), ("바른성장", "growth.html"), ("산후보약", "postpartum.html"), ("N약침 · 초음파 가이드 약침", "yakchim.html")]),
         ("병원소개", [("원장이력", "about.html"), ("진료시간 · 오시는 길", "hours-location.html"), ("예약 · 문의", "reservation.html"), ("공지사항", "notice.html"), ("생활안내", "lifeguide.html"), ("건강정보", "column/"), ("작성·감수 원칙", "editorial-policy.html"), ("자주 묻는 질문", "faq.html"), ("개인정보처리방침", "privacy.html")]),
@@ -540,22 +542,23 @@ HOME_FAQ = [F["hours"], F["where"], F["booking"], F["change"], F["first_visit"],
 
 # 홈 첫 화면 팝업: 안내 이미지(1190×2000 기준 좌표)에 박스별 클릭 영역을 겹쳐 각 페이지로 이동
 POPUP_BOXES = [
-    ("보폐고 엔오 보기", "bopae.html", 60, 418, 582, 888),
-    ("안심환 엔오 보기", "anshim.html", 608, 418, 1130, 888),
-    ("활력·해울공진단 보기", "gongjindan.html", 60, 913, 1130, 1157),
-    ("부종환 엔오 보기", "bujong.html", 60, 1183, 582, 1652),
-    ("엔오 리커버리 패치 보기", "patch.html", 608, 1183, 1130, 1652),
+    ("보폐고 엔오 보기", "bopae.html", 60, 410, 587, 886),
+    ("안심환 엔오 보기", "anshim.html", 613, 410, 1140, 886),
+    ("건장환 엔오 보기", "geonjang.html", 60, 912, 587, 1388),
+    ("부종환 엔오 보기", "bujong.html", 613, 912, 1140, 1388),
+    ("활력공진단 보기", "gongjindan.html", 60, 1414, 587, 1890),
+    ("엔오 리커버리 패치 보기", "patch.html", 613, 1414, 1140, 1890),
 ]
 
 
 def popup_html():
-    W, H = 1190, 2000
+    W, H = 1200, 2250
     spots = "".join(
         f'<a class="pu-hot" href="{h}" aria-label="{esc(l)}" style="left:{x0/W*100:.3f}%;top:{y0/H*100:.3f}%;width:{(x1-x0)/W*100:.3f}%;height:{(y1-y0)/H*100:.3f}%"></a>'
         for l, h, x0, y0, x1, y1 in POPUP_BOXES)
     return f"""<div class="popup" id="homePopup" role="dialog" aria-modal="true" aria-label="치료 안내" hidden>
   <div class="pu-panel" tabindex="-1">
-    <div class="pu-img"><img src="assets/img/popup-guide.jpg" alt="내 몸의 불편함, 어떤 치료가 좋을지 알아볼까요? 보폐고 엔오, 부종환 엔오, 활력·해울공진단, 안심환 엔오, 엔오 리커버리 패치 안내" width="1200" height="2016" decoding="async">{spots}</div>
+    <div class="pu-img"><img src="assets/img/popup-guide.jpg" alt="내 몸의 불편함, 어떤 치료가 좋을지 알아볼까요? 보폐고 엔오, 안심환 엔오, 건장환 엔오, 부종환 엔오, 활력공진단, 엔오 리커버리 패치 안내" width="1200" height="2250" decoding="async">{spots}</div>
     <div class="pu-bar"><button type="button" class="pu-today">오늘 하루 보지 않기</button><button type="button" class="pu-close">닫기</button></div>
   </div>
 </div>"""
@@ -790,6 +793,9 @@ SEO_TITLES = {
     "anshim": dict(
         title="안심환 엔오 | 예민함·긴장·스트레스가 잦을 때 한약 | 구파발경희한의원",
         desc="안심환 엔오는 예민함과 긴장, 스트레스로 불편한 날이 잦을 때 처방하는 한약 환제입니다. 구파발경희한의원에서 약재 구성과 복용 안내를 확인하세요. 비용은 진찰 후 안내해 드립니다."),
+    "geonjang": dict(
+        title="건장환 엔오 | 변을 힘들게 보거나 무를 때 한약 환제 | 구파발경희한의원",
+        desc="건장환 엔오는 변을 힘들게 보는 변비형(비움)과 무른 변이나 설사가 잦고 장이 예민한 설사형(편안)으로 나누어 처방하는 한약 환제입니다. 구파발경희한의원에서 약재 구성과 복용 안내를 확인하세요. 비용은 진찰 후 안내해 드립니다."),
     "bujong": dict(
         title="부종환 엔오 | 종아리가 붓고 당길 때 한약 | 구파발경희한의원",
         desc="부종환 엔오는 붓기와 다리의 당김·뭉침이 잦을 때 처방하는 한약입니다. 구파발경희한의원에서 약재 구성과 복용 안내를 확인하세요. 비용은 진찰 후 안내해 드립니다."),
@@ -838,6 +844,30 @@ PRODUCTS = {
         how=["하루 3회 복용을 기준으로 1개월분은 90포입니다.", "처음에는 10일 체험분(30포)으로 복용감과 변화를 살펴볼 수 있습니다."],
         cautions="이뇨 작용이 있어 저녁 늦게 복용하면 잠자는 동안 소변으로 깰 수 있습니다. 복용 시간은 진찰 시 안내해 드립니다. 신장·심장 질환이 있거나 복용 중인 약이 있으면 알려 주세요. 복용 중 소화 불편이나 알레르기 반응이 있으면 상담해 주세요.",
         desc="붓기와 다리의 당김·뭉침 같은 불편감을 관리하기 위한 한약 처방",),
+    "geonjang": dict(
+        poster="poster-geonjang.jpg",
+        slug="geonjang.html", name="건장환 엔오", theme="geonjang", img="poster-geonjang.jpg", tag="장 · 배변",
+        tagline="편안한 장을 위한 처방",
+        lead="변을 힘들게 보거나, 반대로 묽고 잦아서 불편한 날이 이어질 때 배변 상태에 맞춰 처방하는 한약 환제입니다. 변을 보기 힘든 분께는 '비움', 무른 변이나 설사가 잦고 장이 예민한 분께는 '편안'을 처방합니다.",
+        extra="두 처방 모두 발효차전자피를 바탕으로 한약재를 더했고, 엔오(NO, 산화질소)를 함께 구성했습니다. 발효차전자피는 물을 머금어 부푸는 식이섬유인 차전자피를 발효해 쓴 원료입니다.",
+        facts=["1포 6g", "1박스 30포", "하루 3회 기준 10일분"],
+        herbs=[],
+        herbnote="",
+        types=[
+            dict(name="비움", kind="변비형",
+                 herbs=["발효차전자피", "작약", "후박", "마자인", "견우자"],
+                 note="변이 단단하고 힘주어 봐야 하는 분을 위해, 변의 양과 부드러움, 장의 움직임을 함께 살피는 방향으로 구성했습니다. 대황은 넣지 않고 구성했습니다.",
+                 targets=["변이 딱딱하거나 변을 보기 힘든 경우", "변을 볼 때 힘을 많이 줘야 하는 경우", "변의 양이 적고 배변이 시원하지 않은 경우", "배가 더부룩하고 가스가 자주 차는 경우"]),
+            dict(name="편안", kind="설사형",
+                 herbs=["발효차전자피", "건강", "백출", "오매", "백두옹"],
+                 note="예민한 장을 편안하게 하고 무른 변이 형태를 갖추도록 돕는 방향으로 구성했습니다. 변비와 설사가 번갈아 나타나는 분도 편안을 처방합니다.",
+                 targets=["평소 변이 무르거나 설사를 자주 하는 경우", "아침마다 화장실을 여러 번 가게 되는 경우", "배에 가스가 자주 차고 불편한 경우", "음식이나 스트레스에 장이 예민하게 반응하는 경우", "유산균을 꾸준히 드셔도 장이 불편한 경우"]),
+        ],
+        targets_note=('신경이 예민하고 스트레스를 받으면 장이 불편해지는 분은 <a href="anshim.html">안심환 엔오</a>를 함께 처방하기도 합니다.'),
+        targets=[],
+        how=["1포는 6g이며, 증상이 있을 때는 식사와 상관없이 1회 1포 하루 3회를 기본으로 합니다(1박스 30포 = 10일분).", "불편이 줄어들면 하루 2회로 줄이고, 안정되면 하루 1포씩 꾸준히 드시는 관리 방식으로 이어가기도 합니다.", "비움은 차전자피가 충분히 부풀 수 있도록 물을 넉넉히 드시길 권합니다. 편안은 물을 일부러 늘릴 필요는 없습니다.", "복용하며 변 상태를 살피고, 필요하면 진찰 때 비움과 편안을 바꿔 조정합니다."],
+        cautions="복용 중인 약이나 질환이 있으면 진찰 시 알려 주세요. 복용 중 복통이나 묽은 변이 심해지거나 불편이 이어지면 복용 방법을 상담해 주세요.",
+        desc="변을 힘들게 보거나 무른 변이 잦을 때 배변 상태에 맞춰 처방하는 한약 환제",),
 }
 
 
@@ -888,6 +918,13 @@ def build_product(key):
   </div>
 </section>
 """
+    types_comp = types_for = ""
+    if pr.get("types"):   # 처방이 두 가지 유형으로 나뉘는 제품(건장환: 비움·편안)
+        types_comp = "<div class='type-grid'>" + "".join(
+            f"<div class='type-card'><h3>{esc(t['name'])} <small>{esc(t['kind'])}</small></h3><ul class='herb-chips'>"
+            + "".join(f"<li>{esc(h)}</li>" for h in t["herbs"]) + f"</ul><p class='herb-note'>{t['note']}</p></div>" for t in pr["types"]) + "</div>"
+        types_for = "<div class='type-grid type-for'>" + "".join(
+            f"<div class='type-card'><h3>{esc(t['name'])} <small>{esc(t['kind'])}</small></h3>{checks(t['targets'])}</div>" for t in pr["types"]) + "</div>"
     form_btn = form_note = ""
     if key in ("bopae", "anshim"):
         _form = FORM_BOPAE if key == "bopae" else FORM_ANSHIM
@@ -919,7 +956,8 @@ def build_product(key):
 <section class="sec">
   <div class="container narrow">
     <div class="sec-head left"><span class="tag">COMPOSITION</span><h2>구성</h2>{('<p>' + pr['extra'] + '</p>') if pr['extra'] else ''}</div>
-    <ul class="herb-chips">{chips}</ul>
+    {types_comp}
+    {('<ul class="herb-chips">' + chips + '</ul>') if chips else ''}
     {('<p class="herb-note">' + pr['herbnote'] + '</p>') if pr['herbnote'] else ''}
   </div>
 </section>
@@ -927,7 +965,9 @@ def build_product(key):
 <section class="sec sec-tint">
   <div class="container narrow">
     <div class="sec-head left"><span class="tag">FOR YOU</span><h2>이런 경우 상담해 보세요</h2></div>
-    {checks(pr['targets'])}
+    {types_for}
+    {checks(pr['targets']) if pr['targets'] else ''}
+    {('<p class="type-note">' + pr['targets_note'] + '</p>') if pr.get('targets_note') else ''}
   </div>
 </section>
 
@@ -2039,7 +2079,7 @@ def build_column_preview():
 
 
 
-PAGES = ["index.html", "diet.html", "bopae.html", "anshim.html", "bujong.html", "gongjindan.html", "patch.html", "yakchim.html", "growth.html", "postpartum.html", "accident.html", "neck.html", "back.html", "knee.html", "ankle.html", "elbow.html",
+PAGES = ["index.html", "diet.html", "bopae.html", "anshim.html", "bujong.html", "geonjang.html", "gongjindan.html", "patch.html", "yakchim.html", "growth.html", "postpartum.html", "accident.html", "neck.html", "back.html", "knee.html", "ankle.html", "elbow.html",
          "about.html", "hours-location.html", "faq.html", "reservation.html", "notice.html", "lifeguide.html", "privacy.html"]
 
 
@@ -2049,7 +2089,7 @@ SHORT_LINKS = {"blog": ("naver_blog", "post"), "map": ("naver_place", "map"), "i
                "yt": ("youtube", "video"), "google": ("google_business", "profile"), "kakao": ("kakao", "message"),
                "qr": ("offline", "qr")}
 SHORT_TO = {"accident": "accident.html", "growth": "growth.html", "diet": "diet.html", "bopae": "bopae.html",
-            "anshim": "anshim.html", "bujong": "bujong.html", "gongjindan": "gongjindan.html", "patch": "patch.html",
+            "anshim": "anshim.html", "bujong": "bujong.html", "geonjang": "geonjang.html", "gongjindan": "gongjindan.html", "patch": "patch.html",
             "yakchim": "yakchim.html", "column": "column/", "reservation": "reservation.html"}
 
 
@@ -2107,6 +2147,7 @@ def build_meta():
 - [보폐고 엔오]({DOMAIN}/bopae.html): 호흡기·목 관리 한약 처방. 꿀이 들어가지 않은 제로 버전도 있음
 - [안심환 엔오]({DOMAIN}/anshim.html): 긴장·스트레스 관련 한약 환제
 - [부종환 엔오]({DOMAIN}/bujong.html): 붓기·순환 관리 한약 처방
+- [건장환 엔오]({DOMAIN}/geonjang.html): 변비형(비움)·설사형(편안) 장 관리 한약 환제
 - [활력공진단 · 해울공진단]({DOMAIN}/gongjindan.html): 녹용 포함, 활력공진단 중심, 예민한 분께는 해울공진단, 사향 프리미엄 라인
 - [엔오 리커버리 패치]({DOMAIN}/patch.html): 1팩 16장
 - [산후보약]({DOMAIN}/postpartum.html): 출산 후 기력·붓기·관절·수면 상담, 진찰 후 개인별 맞춤 한약
@@ -2139,7 +2180,7 @@ def build_meta():
 
 
 if __name__ == "__main__":
-    for fn in (build_home, build_diet, lambda: build_product("bopae"), lambda: build_product("anshim"), lambda: build_product("bujong"), build_herbal_redirect, build_gongjindan, build_patch, build_yakchim, build_growth, build_postpartum, build_accident,
+    for fn in (build_home, build_diet, lambda: build_product("bopae"), lambda: build_product("anshim"), lambda: build_product("bujong"), lambda: build_product("geonjang"), build_herbal_redirect, build_gongjindan, build_patch, build_yakchim, build_growth, build_postpartum, build_accident,
                *[ (lambda k=k: build_pain(k)) for k in PAIN ], build_about, build_visit, build_faq, build_reservation, build_notice, build_lifeguide, build_privacy, build_404, build_columns, build_short_links, build_meta):
         fn()
     print("built", len(PAGES) + 1, "pages +", len(ARTICLES), "columns")

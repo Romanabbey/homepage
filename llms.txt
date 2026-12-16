@@ -22,6 +22,7 @@
 - [보폐고 엔오](https://gupabalhani.org/bopae.html): 호흡기·목 관리 한약 처방. 꿀이 들어가지 않은 제로 버전도 있음
 - [안심환 엔오](https://gupabalhani.org/anshim.html): 긴장·스트레스 관련 한약 환제
 - [부종환 엔오](https://gupabalhani.org/bujong.html): 붓기·순환 관리 한약 처방
+- [건장환 엔오](https://gupabalhani.org/geonjang.html): 변비형(비움)·설사형(편안) 장 관리 한약 환제
 - [활력공진단 · 해울공진단](https://gupabalhani.org/gongjindan.html): 녹용 포함, 활력공진단 중심, 예민한 분께는 해울공진단, 사향 프리미엄 라인
 - [엔오 리커버리 패치](https://gupabalhani.org/patch.html): 1팩 16장
 - [산후보약](https://gupabalhani.org/postpartum.html): 출산 후 기력·붓기·관절·수면 상담, 진찰 후 개인별 맞춤 한약

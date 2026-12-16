@@ -11,7 +11,7 @@ from email.utils import parsedate_to_datetime
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data", "blog_posts.json")
 RSS = "https://rss.blog.naver.com/365khsol.xml"
-PAGES = {"neck", "back", "knee", "ankle", "elbow", "accident", "diet", "growth", "postpartum", "yakchim", "gongjindan", "bopae", "anshim", "bujong", "patch"}
+PAGES = {"neck", "back", "knee", "ankle", "elbow", "accident", "diet", "growth", "postpartum", "yakchim", "gongjindan", "bopae", "anshim", "bujong", "geonjang", "patch"}
 
 
 def post_id(url):
