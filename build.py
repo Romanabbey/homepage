@@ -846,6 +846,7 @@ PRODUCTS = {
         desc="붓기와 다리의 당김·뭉침 같은 불편감을 관리하기 위한 한약 처방",),
     "geonjang": dict(
         poster="poster-geonjang.jpg",
+        poster_hd="poster-geonjang-hd.jpg",
         slug="geonjang.html", name="건장환 엔오", theme="geonjang", img="poster-geonjang.jpg", tag="장 · 배변",
         tagline="편안한 장을 위한 처방",
         lead="변을 힘들게 보거나, 반대로 묽고 잦아서 불편한 날이 이어질 때 배변 상태에 맞춰 처방하는 한약 환제입니다. 변을 보기 힘든 분께는 '비움', 무른 변이나 설사가 잦고 장이 예민한 분께는 '편안'을 처방합니다.",
@@ -874,7 +875,9 @@ PRODUCTS = {
 def build_product(key):
     pr = PRODUCTS[key]
     if pr.get("poster"):
-        hero_visual = f'''<figure class="pp-visual poster-fig"><a href="assets/img/{pr['poster']}" target="_blank" rel="noopener" aria-label="{pr['name']} 안내 이미지 크게 보기"><img class="poster" src="assets/img/{pr['poster']}" alt="{pr['name']} 안내 이미지" width="1080" height="1080" fetchpriority="high"></a><figcaption class="pp-cap">이미지를 누르면 크게 볼 수 있습니다.</figcaption></figure>'''
+        _hd = pr.get("poster_hd") or pr['poster']
+        _hd_px = 2006 if pr.get("poster_hd") else 1080
+        hero_visual = f'''<figure class="pp-visual poster-fig"><a href="assets/img/{_hd}" target="_blank" rel="noopener" aria-label="{pr['name']} 안내 이미지 크게 보기"><img class="poster" src="assets/img/{_hd}" alt="{pr['name']} 안내 이미지" width="{_hd_px}" height="{_hd_px}" fetchpriority="high"></a><figcaption class="pp-cap">이미지를 누르면 크게 볼 수 있습니다.</figcaption></figure>'''
     else:
         hero_visual = f'''<figure class="pp-visual"><img src="assets/img/{pr['img']}" alt="" width="1400" height="1090" fetchpriority="high"><span class="pp-emb">{emblem(key)}</span></figure>'''
     chips = "".join(f"<li>{esc(h)}</li>" for h in pr["herbs"])
