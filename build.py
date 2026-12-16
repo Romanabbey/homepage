@@ -24,6 +24,7 @@ CLINIC = dict(
 )
 FORM_BOPAE = "https://forms.gle/RTAiH2DJURJeiMsp9"  # 보폐고 엔오 처방 문의 접수(구글 설문지)
 FORM_ANSHIM = "https://forms.gle/BaG681yk2Wxik8uc8"  # 안심환 엔오 처방 문의 접수(구글 설문지)
+FORM_GEONJANG = "https://forms.gle/U9dYrCLi9DrHAG6P8"  # 건장환 엔오 처방 문의 접수(구글 설문지)
 TEL = "tel:" + CLINIC["phone"].replace("-", "")
 BOOKING = "https://booking.naver.com/booking/13/bizes/1548936"  # 네이버 예약
 EXT = 'target="_blank" rel="noopener"'
@@ -932,8 +933,8 @@ def build_product(key):
         types_for = "<div class='type-grid type-for'>" + "".join(
             f"<div class='type-card'><h3>{esc(t['name'])} <small>{esc(t['kind'])}</small></h3>{checks(t['targets'])}</div>" for t in pr["types"]) + "</div>"
     form_btn = form_note = ""
-    if key in ("bopae", "anshim"):
-        _form = FORM_BOPAE if key == "bopae" else FORM_ANSHIM
+    if key in ("bopae", "anshim", "geonjang"):
+        _form = {"bopae": FORM_BOPAE, "anshim": FORM_ANSHIM, "geonjang": FORM_GEONJANG}[key]
         form_btn = f'<a class="btn btn-honey" href="{_form}" {EXT}>비대면 전화 처방 {ico("ext")}</a>'
         form_note = '<p class="pp-formnote">처방 문의는 접수 후 원장이 확인하고 연락드립니다.</p>'
 
