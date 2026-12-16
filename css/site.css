@@ -927,7 +927,7 @@ h1,h2,h3{word-break:keep-all;text-wrap:balance}
 /* 홈 첫 화면 팝업 */
 .popup[hidden]{display:none}
 .popup{position:fixed;inset:0;z-index:200;display:grid;place-items:center;padding:12px;background:rgba(10,18,40,.62)}
-.pu-panel{background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 24px 70px rgba(0,0,0,.4);width:min(94vw,500px,calc((100vh - 80px) * 1200 / 2148));width:min(94vw,500px,calc((100dvh - 80px) * 1200 / 2148));display:flex;flex-direction:column}
+.pu-panel{background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 24px 70px rgba(0,0,0,.4);width:min(94vw,500px,calc((100vh - 80px) * 1200 / 2166));width:min(94vw,500px,calc((100dvh - 80px) * 1200 / 2166));display:flex;flex-direction:column}
 .pu-img{position:relative;line-height:0}
 .pu-img img{display:block;width:100%;height:auto}
 .pu-hot{position:absolute;border-radius:12px;outline-offset:-2px}
