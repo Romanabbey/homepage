@@ -581,9 +581,12 @@ def build_home():
   <img src="assets/img/gong-card.jpg" alt="활력 · 해울 공진단 안내 이미지" loading="lazy" width="1080" height="1080">
   <span class="lu-go">{ico('arrow')}</span>
 </a>"""
-    patch = f"""<a class="lineup t-patch patch-bar reveal" href="patch.html">
-  <img src="assets/img/n-patch-card.jpg" alt="엔오 리커버리 패치 제품" loading="lazy" width="1200" height="848">
-  <span class="pb-txt"><b>엔오 리커버리 패치</b><p>내원하지 않는 날에도 간편하게<br>사용할 수 있도록 만든 패치입니다.</p></span>
+    patch = f"""<a class="lineup t-patch reveal has-poster" href="patch.html">
+  <span class="lu-emb">{emblem('patch')}</span>
+  <span class="lu-tag">근육 · 관절</span>
+  <h3>엔오 리커버리 패치</h3>
+  <p>간편하게 붙이는 셀프케어</p>
+  <img class="poster" src="assets/img/poster-patch.jpg" alt="엔오 리커버리 패치 안내 이미지" loading="lazy" width="1080" height="1080">
   <span class="lu-go">{ico('arrow')}</span>
 </a>"""
     services = [
