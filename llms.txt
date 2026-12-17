@@ -40,6 +40,7 @@
 - 지도: https://map.naver.com/p/entry/place/13116400 (네이버), https://place.map.kakao.com/1052835355 (카카오)
 
 ## 건강정보 (https://gupabalhani.org/column/)
+- [건장환 엔오는 어떤 한약인가요? 변을 볼 때 힘들거나 자꾸 묽을 때](https://gupabalhani.org/column/geonjang-guide.html): 건장환 엔오는 변을 보기 힘든 분께 '비움', 무르고 잦은 분께 '편안'을 처방하는 한약 환제입니다. 두 처방의 구분, 구성 약재, 1포 6g 복용법, 먼저 알려 주실 것을 정리했습니다.
 - [만성 기침의 흔한 원인은 무엇인가요? 후비루·기침형 천식·역류와 한약 연구](https://gupabalhani.org/column/chronic-cough-three-causes.html): 8주를 넘긴 만성 기침에서 먼저 따지는 세 가지 원인(상기도기침증후군, 기침형 천식, 위식도역류), 원인별 한약 임상시험과 그 한계, 진찰 때 가져오면 좋은 기록, 한의원에서 살피는 방법을 정리했습니다.
 - [뼈 나이란 무엇이고 실제 나이와 왜 다른가요? 읽는 법과 숫자의 한계](https://gupabalhani.org/column/bone-age-basics.html): 뼈 나이가 무엇을 재는 값인지, 실제 나이와 달라지는 이유, 앞서거나 늦을 때 읽는 방향, 결과지 숫자의 오차, 방사선 없는 초음파 성장판 검사와 진찰에서 함께 보는 자료를 정리했습니다.
 - [다이어트를 시작하기 전에 무엇을 확인하나요? 설문·인바디·혈액검사](https://gupabalhani.org/column/diet-before-check.html): 다이어트를 시작하기 전에 살피는 원인과 동반 질환, 초진 설문, 약과 체중의 관계, 인바디의 정확도와 한계, 혈액검사 항목, 첫 두 달의 목표와 식단을 정리했습니다.

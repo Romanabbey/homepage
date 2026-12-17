@@ -857,6 +857,7 @@ PRODUCTS = {
         poster="poster-geonjang.jpg",
         poster_hd="poster-geonjang-hd.jpg",
         slug="geonjang.html", name="건장환 엔오", theme="geonjang", img="poster-geonjang.jpg", tag="장 · 배변",
+        feature=["geonjang-guide"], feature_fill=3, feature_label="배변·장",
         tagline="편안한 장을 위한 처방",
         lead="변을 힘들게 보거나, 반대로 묽고 잦아서 불편한 날이 이어질 때 배변 상태에 맞춰 처방하는 한약 환제입니다. 변을 보기 힘든 분께는 '비움', 무른 변이나 설사가 잦고 장이 예민한 분께는 '편안'을 처방합니다.",
         extra="두 처방 모두 발효차전자피를 바탕으로 한약재를 더했고, 엔오(NO, 산화질소)를 함께 구성했습니다. 발효차전자피는 물을 머금어 부푸는 식이섬유인 차전자피를 발효해 쓴 원료입니다.",
