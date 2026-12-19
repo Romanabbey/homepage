@@ -478,5 +478,17 @@
   "pm25": "좋음",
   "category": "cold",
   "phrase": "길이 얼 수 있어요. 미끄러지지 않게 조심하세요."
+ },
+ {
+  "date": "2026-12-20",
+  "sky": "흐림",
+  "precip": false,
+  "tmn": -7,
+  "tmx": 3,
+  "pop": 30,
+  "pm10": null,
+  "pm25": null,
+  "category": "diurnal",
+  "phrase": "낮과 밤의 기온 차가 커요. 목을 따뜻하게 감싸 주세요."
  }
 ]
