@@ -502,5 +502,17 @@
   "pm25": "좋음",
   "category": "diurnal",
   "phrase": "입고 벗기 편한 옷을 입으세요."
+ },
+ {
+  "date": "2026-12-22",
+  "sky": "구름많음",
+  "precip": false,
+  "tmn": -1,
+  "tmx": 6,
+  "pop": 20,
+  "pm10": "보통",
+  "pm25": "보통",
+  "category": "cold",
+  "phrase": "추운 날 아침엔 천천히 일어나세요."
  }
 ]
