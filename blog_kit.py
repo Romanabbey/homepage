@@ -2,8 +2,8 @@
 """네이버 블로그 복사용 페이지 만들기.
 사용: python3 blog_kit.py blog_out/글이름.txt [이미지폴더]
 초안 형식: [제목] [본문] [참고 문헌] [맺음 안내] [추천 태그] 구역, 본문 안에 {{img:파일이름.png}} 로 이미지 위치 표시.
-결과: 같은 폴더에 글이름-copy.html 생성, 이미지는 ~/Downloads/블로그이미지/글이름/ 에 복사 후 폴더를 엽니다."""
-import json, sys, os, re, html, shutil, subprocess, base64
+결과: 같은 폴더에 글이름-copy.html 생성, 원본 이미지 폴더를 엽니다(복사본은 만들지 않음)."""
+import json, sys, os, re, html, subprocess, base64
 
 src_path = sys.argv[1]
 base = os.path.splitext(os.path.basename(src_path))[0]
@@ -203,12 +203,11 @@ json.dump({"title": title, "tags": [t.lstrip("#") for t in tags.split() if t.str
           open(kit, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 print("자동 입력용:", os.path.abspath(kit))
 
-# 이미지 → 다운로드 폴더
-dl = os.path.expanduser(f"~/Downloads/블로그이미지/{base}")
-os.makedirs(dl, exist_ok=True)
-for n in dict.fromkeys(used):
-    p = os.path.join(img_dir, n)
-    if os.path.exists(p): shutil.copy(p, dl)
-print("복사용 페이지:", res); print("이미지 폴더:", dl, "(", len(set(used)), "장 )")
+# 이미지는 원본 폴더만 연다 (복사본은 원본을 고칠 때 옛날 것으로 남아서 만들지 않음, 2026-12-23 원장)
+img_abs = os.path.abspath(img_dir)
+missing = [n for n in dict.fromkeys(used) if not os.path.exists(os.path.join(img_dir, n))]
+print("복사용 페이지:", res); print("이미지 폴더:", img_abs, "(", len(set(used)), "장 )")
+if missing: print("없는 이미지:", ", ".join(missing))
 if sys.platform == "darwin":
-    subprocess.run(["open", res]); subprocess.run(["open", dl])
+    subprocess.run(["open", res])
+    if os.path.isdir(img_abs): subprocess.run(["open", img_abs])
