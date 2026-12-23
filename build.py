@@ -73,8 +73,8 @@ NAV = [
     ("엔오처방", "index.html#products", [
         ("보폐고 엔오", "bopae.html"),
         ("안심환 엔오", "anshim.html"),
-        ("부종환 엔오", "bujong.html"),
         ("건장환 엔오", "geonjang.html"),
+        ("부종환 엔오", "bujong.html"),
         ("활력 · 해울 공진단", "gongjindan.html"),
         ("엔오 리커버리 패치", "patch.html"),
     ]),
@@ -381,7 +381,7 @@ def header_html(current):
 
 def footer_html():
     groups = [
-        ("엔오처방", [("보폐고 엔오", "bopae.html"), ("안심환 엔오", "anshim.html"), ("부종환 엔오", "bujong.html"), ("건장환 엔오", "geonjang.html"), ("활력·해울 공진단", "gongjindan.html"), ("엔오 리커버리 패치", "patch.html")]),
+        ("엔오처방", [("보폐고 엔오", "bopae.html"), ("안심환 엔오", "anshim.html"), ("건장환 엔오", "geonjang.html"), ("부종환 엔오", "bujong.html"), ("활력·해울 공진단", "gongjindan.html"), ("엔오 리커버리 패치", "patch.html")]),
         ("통증", [("목·어깨통증", "neck.html"), ("허리통증", "back.html"), ("무릎통증 (연골검사)", "knee.html"), ("발목통증", "ankle.html"), ("팔꿈치통증", "elbow.html")]),
         ("진료", [("교통사고", "accident.html"), ("다이어트", "diet.html"), ("바른성장", "growth.html"), ("산후보약", "postpartum.html"), ("N약침 · 초음파 가이드 약침", "yakchim.html")]),
         ("병원소개", [("원장이력", "about.html"), ("진료시간 · 오시는 길", "hours-location.html"), ("예약 · 문의", "reservation.html"), ("공지사항", "notice.html"), ("생활안내", "lifeguide.html"), ("건강정보", "column/"), ("작성·감수 원칙", "editorial-policy.html"), ("자주 묻는 질문", "faq.html"), ("개인정보처리방침", "privacy.html")]),
@@ -570,6 +570,10 @@ def popup_html():
 </div>"""
 
 
+# 홈 엔오처방 카드 순서 (메뉴와 같게, 12/23 건장환↔부종환)
+HOME_ORDER = ["bopae", "anshim", "geonjang", "bujong"]
+
+
 def build_home():
     prods = "".join(f"""<a class="lineup t-{k} reveal{' has-poster' if pr.get('poster') else ''}" href="{pr['slug']}">
   <span class="lu-emb">{emblem(k)}</span>
@@ -578,7 +582,7 @@ def build_home():
   <p>{pr['tagline']}</p>
   {('<img class="poster" src="' + av(pr['poster']) + '" alt="' + pr['name'] + ' 안내 이미지" loading="lazy" width="1080" height="1080">') if pr.get('poster') else ('<img src="assets/img/' + pr['img'] + '" alt="" loading="lazy" width="1400" height="1090">')}
   <span class="lu-go">{ico('arrow')}</span>
-</a>""" for k, pr in PRODUCTS.items())
+</a>""" for k, pr in sorted(PRODUCTS.items(), key=lambda kv: HOME_ORDER.index(kv[0])))
     gong = f"""<a class="lineup t-gong reveal" href="gongjindan.html">
   <span class="lu-emb">{emblem('gong')}</span>
   <span class="lu-tag">공진단</span>
