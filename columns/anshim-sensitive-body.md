@@ -6,9 +6,9 @@ seo_title: 작은 일에도 예민해지는 이유, 긴장할 때 몸의 반응�
 description: 사소한 일에도 예민해지는 배경을 스트레스 반응, 수면 부족, 카페인, 호흡 연습 연구로 살펴보고, 진찰 전에 적어 두면 좋은 메모와 안심환 엔오 처방 기준을 정리했습니다.
 summary: 예민함에는 마음가짐만이 아니라 **몸의 긴장 반응, 잠, 카페인**이 함께 얽혀 있을 수 있습니다. 잠을 줄인 실험 154편을 모은 분석에서 수면 부족은 **불안 증상을 늘리고 긍정적인 기분을 줄였고**, 카페인은 건강한 사람의 불안 증가와 관련이 있었으며 **400mg 이상**에서 두드러졌습니다. 예민함이 이어지면 구파발경희한의원에서 잠·소화·몸의 긴장을 함께 진찰한 뒤 **안심환 엔오**를 처방합니다.
 related: anshim.html
-image: column/stress1-og.jpg
-thumb: column/stress1-thumb.jpg
-card: column/stress1-card.jpg
+image: column/stress1-v2-og.jpg
+thumb: column/stress1-v2-thumb.jpg
+card: column/stress1-v2-card.jpg
 video: datRSt3_JOI
 video_title: 작은 일에도 예민해지는 이유, 몸에서는 무슨 일이 일어날까요? 스트레스·긴장·자율신경 이야기 1편
 video_desc: 긴장할 때 몸의 반응, 잠과 카페인의 영향, 길게 내쉬는 호흡 연구, 진찰 전에 적어 두면 좋은 메모를 1분 남짓으로 정리했습니다.
