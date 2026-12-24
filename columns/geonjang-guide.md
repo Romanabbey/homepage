@@ -6,8 +6,9 @@ seo_title: 건장환 엔오란? 변비·설사로 힘들 때 쓰는 한약 | 구
 description: 건장환 엔오는 변을 보기 힘든 분께 '비움', 무르고 잦은 분께 '편안'을 처방하는 한약 환제입니다. 두 처방의 구분, 구성 약재, 1포 6g 복용법, 먼저 알려 주실 것을 정리했습니다.
 summary: **건장환 엔오**는 배변 상태에 맞춰 고르는 **한약 환제**로, 변을 보기 힘들면 **비움**, 무르거나 잦으면 **편안**을 처방합니다. 1포는 6g, 1박스는 30포이고 하루 세 번 기준 열흘분입니다. 어느 쪽이 맞는지는 구파발경희한의원 진찰에서 변의 모양·횟수·배 상태를 듣고 정합니다.
 related: geonjang.html
-image: column/geonjang-og.jpg
-thumb: column/geonjang-thumb.jpg
+image: column/geonjang-v2-og.jpg
+thumb: column/geonjang-v2-thumb.jpg
+card: column/geonjang-v2-card.jpg
 video: 0sU6poQoqkc
 video_title: 건장환 엔오 1분 요약 — 변비·설사로 힘들 때 쓰는 한약
 video_desc: 진료실에서 듣는 배변 이야기에서 시작해 비움·편안 두 처방의 차이, 공통 발효차전자피와 처방별 약재, 1포 6g·30포·하루 3회 10일분 복용법, 미리 알려 주실 약과 건강기능식품을 1분으로 정리한 영상입니다. 안심환 엔오와 함께 처방하기도 합니다.

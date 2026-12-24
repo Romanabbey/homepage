@@ -6,9 +6,9 @@ seo_title: 신경성 소화불량, 스트레스받으면 체하는 이유와 한
 description: 스트레스를 받을 때마다 체하고 명치가 막히는 신경성 소화불량을 불안과 소화의 관계, 증상 두 갈래, 한약 연구 두 가지, 진료실에서 살피는 것, 안심환 엔오 처방, 긴장한 날의 식사로 나누어 정리했습니다.
 summary: 신경성 소화불량은 **불안·긴장과 소화 불편이 서로 맞물려** 나타날 수 있는 상태로, 의학 용어로는 **기능성 소화불량**에 가깝습니다. 증상은 **식후 더부룩함·이른 포만감**과 **명치 통증·쓰림**의 두 갈래로 나누어 보며 함께 오기도 합니다. 구파발경희한의원에서는 체하는 때와 긴장, 잠, 식사를 함께 진찰하고, 예민함이 소화 불편과 얽혀 있으면 **안심환 엔오**를 처방합니다.
 related: anshim.html
-image: column/stress2-og.jpg
-thumb: column/stress2-thumb.jpg
-card: column/stress2-card.jpg
+image: column/stress2-v2-og.jpg
+thumb: column/stress2-v2-thumb.jpg
+card: column/stress2-v2-card.jpg
 video: CYl3tslN-cw
 video_title: 신경만 쓰면 체하고 속이 꽉 막힐 때, 무엇을 살펴야 할까요? | 스트레스·긴장·자율신경 이야기 2편 | 구파발경희한의원
 video_desc: 불안과 소화 불편의 관계, 신경성 소화불량의 두 갈래, 국내 한약 임상시험, 진료실에서 여쭙는 것, 긴장한 날의 식사를 1분 남짓에 담았습니다.
