@@ -5,7 +5,7 @@
   - 에어코리아 측정소 '은평구' 실시간 측정값 (ArpltnInforInqireSvc/getMsrstnAcctoRltmMesureDnsty)
 사용: DATA_GO_KR_KEY=... python3 scripts/update_weather.py
 """
-import os, sys, json, random, datetime, urllib.request, urllib.parse
+import os, sys, json, random, time, datetime, http.client, urllib.request, urllib.parse
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 WEATHER = os.path.join(ROOT, "data", "weather.json")
@@ -19,10 +19,18 @@ PRIORITY = ["rain", "dust", "diurnal", "cold", "hot", "clear", "default"]
 WINDOW = 14  # 이 기간(일) 안에 쓴 문구는 다시 쓰지 않음
 
 
-def get(url, params):
+def get(url, params, waits=(20, 60, 120)):
     q = urllib.parse.urlencode(params)
-    with urllib.request.urlopen(url + "?" + q, timeout=30) as r:
-        return json.loads(r.read().decode("utf-8"))
+    # 공공데이터 서버가 아침에 늦거나 끊기는 일이 있어, 쉬었다가 다시 시도합니다.
+    for i, wait in enumerate(waits + (None,), 1):
+        try:
+            with urllib.request.urlopen(url + "?" + q, timeout=30) as r:
+                return json.loads(r.read().decode("utf-8"))
+        except (OSError, ValueError, http.client.HTTPException) as e:
+            print("%d번째 요청 실패: %s" % (i, type(e).__name__), getattr(e, "code", ""), file=sys.stderr)
+            if wait is None:
+                raise
+            time.sleep(wait)
 
 
 def base_time(now):
