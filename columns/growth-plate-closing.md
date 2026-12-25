@@ -6,9 +6,9 @@ seo_title: 성장판 닫히는 시기, 남아·여아 차이와 초경 후 키 �
 description: 성장판이 닫혔다는 것의 뜻, 발에서 손목으로 이어지는 닫힘 순서, 스웨덴 MRI 연구의 나이별 닫힘 비율, 여아와 남아의 차이, 초경 뒤 키 성장과 체중·운동의 관계, 초음파로 성장판 상태를 확인하는 방법을 정리했습니다.
 summary: 성장판이 닫히는 나이는 **숫자 하나로 정해져 있지 않습니다.** 스웨덴 14~21세 958명의 MRI 연구에서 여성은 남성보다 약 2년 먼저 닫혔지만, 같은 17세 여성 가운데서도 손목 요골이 닫힌 사람은 75%였고 나머지는 아직 열려 있었습니다. 닫히는 때는 부위마다 달라 발 쪽이 먼저, 손목이 가장 늦었습니다. 초경 뒤에도 키는 자랄 수 있어, 나이표보다 아이의 지금 상태를 함께 봅니다.
 related: growth.html
-image: column/gplate1-og.jpg
-thumb: column/gplate1-thumb.jpg
-card: column/gplate1-card.jpg
+image: column/gplate1-v2-og.jpg
+thumb: column/gplate1-v2-thumb.jpg
+card: column/gplate1-v2-card.jpg
 video: oQYZl95fmNQ
 video_title: 성장판은 언제 닫히나요? 남아·여아 차이 | 키 성장 이야기 8편 | 구파발경희한의원
 video_desc: 성장판이 닫힌다는 뜻, 부위마다 다른 닫힘 순서, 연구 속 나이별 닫힘 비율과 남녀 차이, 초경 뒤 키 성장, 초음파로 상태를 확인하는 방법을 1분 남짓으로 담았습니다.
