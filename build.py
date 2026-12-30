@@ -2105,7 +2105,7 @@ PAGES = ["index.html", "diet.html", "bopae.html", "anshim.html", "bujong.html", 
 SHORT_LINKS = {"blog": ("naver_blog", "post"), "map": ("naver_place", "map"), "insta": ("instagram", "profile"),
                "yt": ("youtube", "video"), "google": ("google_business", "profile"), "kakao": ("kakao", "message"),
                "qr": ("offline", "qr")}
-SHORT_TO = {"accident": "accident.html", "growth": "growth.html", "diet": "diet.html", "bopae": "bopae.html",
+SHORT_TO = {"accident": "accident.html", "growth": "growth.html", "diet": "diet.html", "neck": "neck.html", "bopae": "bopae.html",
             "anshim": "anshim.html", "bujong": "bujong.html", "geonjang": "geonjang.html", "gongjindan": "gongjindan.html", "patch": "patch.html",
             "yakchim": "yakchim.html", "column": "column/", "reservation": "reservation.html"}
 
